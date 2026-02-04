@@ -12,5 +12,5 @@ import java.util.Date
  */
 data class Record(
     val highScore: Int = 0,
-    val timestamp: Date = Date(0) // Usamos Date(0) para representar un record no establecido (01/01/1970)
+    val timestamp: Date = Date(0)
 )
