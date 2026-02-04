@@ -1,0 +1,18 @@
+# ROLE: Experta en Android (Kotlin e Room)
+# OBXECTIVO: Cambiar SQLite por Room e gardar o nome do xogador.
+
+# PLANIFICACIÓN (Axente Architect):
+- Analizar 'build.gradle.kts' para engadir as librerías de Room e KSP.
+- Modificar 'Record.kt' para que acepte un String chamado 'playerName'.
+- Crear 'RecordRoom.kt' coa táboa (Entity), o acceso (Dao) e a base de datos.
+- Pensar como cambiar 'MainActivity' para usar o novo repositorio de Room.
+
+# EXECUCIÓN (Axente Developer):
+- Crear 'RecordEntity' cun ID fixo que sexa 0. Así sempre haberá un só record e borrarase o vello ao gardar.
+- No 'RoomRecordRepository', crear unha variable co teu nome (exemplo: val nome = "Brais").
+- Gardar ese nome sempre que se garde un record novo.
+- En 'SimonGameScreen', facer que o texto do record poña o nome entre parénteses.
+- REGRAS IMPORTANTES:
+  1. Comentarios moi utiles e explicativos
+  2. Ter coidado coas modificacions para non romper a lóxica inicial.
+  3. .Planificar de forma simple dendo o mais nuclar, ata ver o conxunto completo, tendo en conta cada arquivo.
