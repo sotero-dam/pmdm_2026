@@ -5,7 +5,7 @@ import com.example.simonadice.model.Record
 import java.util.Date
 
 /**
- * Interfaz para la capa de Repositorio de Records.
+ * Int erfaz para la capa de Repositorio de Records.
  * Define las operaciones de guardado y lectura, haciendo que el ViewModel sea independiente del mecanismo de almacenamiento (SharedPreferences, BD, etc.).
  *
  * @see <a href="https://developer.android.com/topic/architecture/data-layer#repository">Android Development Docs: Data Layer (Repositories)</a>
