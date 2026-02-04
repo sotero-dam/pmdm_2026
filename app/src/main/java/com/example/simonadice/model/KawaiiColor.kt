@@ -1,7 +1,7 @@
 package com.example.simonadice.model
 
 /**
- * Representa un botón de color del juego.
+ * Representa un botón de color de l juego.
  */
 data class KawaiiColor(
     val id: Int,
